@@ -11,6 +11,7 @@
   const result = document.getElementById('result');
   const header = document.getElementById('section-page-header');
   const back = document.getElementById('section-back');
+  const pageTitle = document.title;
 
   function requestedSection() {
     const value = new URL(location.href).searchParams.get('section');
@@ -48,7 +49,7 @@
       delete root.dataset.section;
       result.setAttribute('aria-labelledby', 'result-name');
       header.hidden = true;
-      document.title = 'GBTI · 股票人格与每周精选';
+      document.title = pageTitle;
       Object.values(sections).forEach(item => { const panel = document.getElementById(item.id); if (panel) panel.open = false; });
       if (!result.hidden && document.getElementById('dimension-fold').open) {
         requestAnimationFrame(function () { if (typeof refreshRadar === 'function') refreshRadar(); });
