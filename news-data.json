@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-12T17:33:41.936173+08:00",
+  "fetchedAt": "2026-12-12T17:40:05.388942+08:00",
   "timezone": "Asia/Shanghai",
   "sources": [
     {
@@ -9,8 +9,8 @@
       "state": "ok",
       "count": 15,
       "truncated": false,
-      "checkedAt": "2026-12-12T17:33:41.936173+08:00",
-      "fetchedAt": "2026-12-12T17:33:41.936173+08:00",
+      "checkedAt": "2026-12-12T17:40:05.388942+08:00",
+      "fetchedAt": "2026-12-12T17:40:05.388942+08:00",
       "recentCount": 3,
       "latestPublishedAt": "2026-12-11T09:30:00+08:00",
       "rejectedFutureCount": 0
@@ -21,8 +21,8 @@
       "state": "ok",
       "count": 30,
       "truncated": false,
-      "checkedAt": "2026-12-12T17:33:41.936173+08:00",
-      "fetchedAt": "2026-12-12T17:33:41.936173+08:00",
+      "checkedAt": "2026-12-12T17:40:05.388942+08:00",
+      "fetchedAt": "2026-12-12T17:40:05.388942+08:00",
       "recentCount": 30,
       "latestPublishedAt": "2026-12-12T17:28:23+08:00",
       "rejectedFutureCount": 0
@@ -33,14 +33,28 @@
       "state": "ok",
       "count": 2388,
       "truncated": true,
-      "checkedAt": "2026-12-12T17:33:41.936173+08:00",
-      "fetchedAt": "2026-12-12T17:33:41.936173+08:00",
+      "checkedAt": "2026-12-12T17:40:05.388942+08:00",
+      "fetchedAt": "2026-12-12T17:40:05.388942+08:00",
       "recentCount": 2388,
-      "latestPublishedAt": "2026-12-12T17:31:42+08:00",
+      "latestPublishedAt": "2026-12-12T17:39:19+08:00",
       "rejectedFutureCount": 0
     }
   ],
   "articles": [
+    {
+      "id": "332466128437797d1369",
+      "title": "安心支付被央行注销支付牌照",
+      "summary": "12月11日，央行官网信息显示，北京安心支付有限公司（简称安心支付）支付牌照已于日前被正式注销，成为年内第13家被注销牌照的支付机构。天眼查显示，安心支付实际控制人为民生置业有限公司，后者由中国民生银行股份有限公司工会委员会100%持股。（中国基金报）",
+      "url": "https://wallstreetcn.com/livenews/3214386",
+      "publishedAt": "2026-12-12T17:39:19+08:00",
+      "source": "华尔街见闻",
+      "publisher": "华尔街见闻",
+      "sourceTier": "media",
+      "sourceId": "wallstreetcn",
+      "summaryMethod": "source-excerpt",
+      "publisherAttribution": "source-fallback",
+      "titleMethod": "source-title"
+    },
     {
       "id": "e92feb0bcbc4fc13ab76",
       "title": "“量子之父”潘建伟：2035年量子计算机或威胁现行公钥密码，建议尽早迁移加密体系",
@@ -11607,6 +11621,48 @@
       "title": "德国11月CPI同比终值 2.6%，预期 2.6%，初值 2.6%",
       "summary": "德国11月CPI同比终值 2.6%，预期 2.6%，初值 2.6%。",
       "url": "https://wallstreetcn.com/livenews/3213255",
+      "publishedAt": "2026-12-10T15:00:05+08:00",
+      "source": "华尔街见闻",
+      "publisher": "华尔街见闻",
+      "sourceTier": "media",
+      "sourceId": "wallstreetcn",
+      "summaryMethod": "source-excerpt",
+      "publisherAttribution": "source-fallback",
+      "titleMethod": "source-excerpt"
+    },
+    {
+      "id": "336c1888ce50d58d51d8",
+      "title": "德国11月调和CPI同比终值 2.7%，预期 2.7%，初值 2.7%",
+      "summary": "德国11月调和CPI同比终值 2.7%，预期 2.7%，初值 2.7%。",
+      "url": "https://wallstreetcn.com/livenews/3213254",
+      "publishedAt": "2026-12-10T15:00:05+08:00",
+      "source": "华尔街见闻",
+      "publisher": "华尔街见闻",
+      "sourceTier": "media",
+      "sourceId": "wallstreetcn",
+      "summaryMethod": "source-excerpt",
+      "publisherAttribution": "source-fallback",
+      "titleMethod": "source-excerpt"
+    },
+    {
+      "id": "080e4abf9b3648f2858c",
+      "title": "德国11月CPI环比终值 -0.5%，预期 -0.5%，初值 -0.5%",
+      "summary": "德国11月CPI环比终值 -0.5%，预期 -0.5%，初值 -0.5%。",
+      "url": "https://wallstreetcn.com/livenews/3213253",
+      "publishedAt": "2026-12-10T15:00:05+08:00",
+      "source": "华尔街见闻",
+      "publisher": "华尔街见闻",
+      "sourceTier": "media",
+      "sourceId": "wallstreetcn",
+      "summaryMethod": "source-excerpt",
+      "publisherAttribution": "source-fallback",
+      "titleMethod": "source-excerpt"
+    },
+    {
+      "id": "18f4b06ba945b7eb1603",
+      "title": "德国11月调和CPI环比终值 -0.6%，预期 -0.6%，初值 -0.6%",
+      "summary": "德国11月调和CPI环比终值 -0.6%，预期 -0.6%，初值 -0.6%。",
+      "url": "https://wallstreetcn.com/livenews/3213252",
       "publishedAt": "2026-12-10T15:00:05+08:00",
       "source": "华尔街见闻",
       "publisher": "华尔街见闻",
