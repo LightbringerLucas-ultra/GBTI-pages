@@ -6,7 +6,7 @@
   const qr=modal.querySelector('[data-donation-qr]'),error=modal.querySelector('[data-donation-error]'),countdown=modal.querySelector('[data-donation-countdown]');
   const confirm=modal.querySelector('[data-donation-confirm]'),renew=modal.querySelector('[data-donation-renew]'),connection=modal.querySelector('[data-donation-connection]');
   const storageKey='gbti_donation_intent_v1';let token='',intent=null,offset=0,confirmed=false,busy=false,lastFocus=null,timer=0;
-  try{const saved=JSON.parse(sessionStorage.getItem(storageKey)||'null');if(saved&&/^[a-f0-9]{64}$/.test(saved.token)){token=saved.token;intent=saved.intent||null;}}catch(_){}
+  try{const saved=window.GBTI_DONATION_CLOUD_ENABLED===false?null:JSON.parse(sessionStorage.getItem(storageKey)||'null');if(saved&&/^[a-f0-9]{64}$/.test(saved.token)){token=saved.token;intent=saved.intent||null;}}catch(_){}
   if(!token&&window.crypto?.getRandomValues)token=Array.from(crypto.getRandomValues(new Uint8Array(32)),x=>x.toString(16).padStart(2,'0')).join('');
   function save(){try{sessionStorage.setItem(storageKey,JSON.stringify({token,intent}));}catch(_){}}
   const messages={amounts_busy:'这个档位的专属金额暂时已占满，请选择其他档位或稍后再试。',too_many_requests:'操作有点频繁，请一分钟后再试。',invalid_input:'昵称请使用 1–20 个汉字、字母或数字，可含空格、点、横线；填写昵称时请勾选公开展示。',not_found:'这次金额预留已失效，请重新生成。'};
@@ -35,7 +35,7 @@
   async function refresh(){if(!intent||busy)return;try{await request('/api/intents/status',{clientToken:token,id:intent.id});render();}catch(e){if(e.message===messages.not_found){intent=null;save();render();}sayError(e.message);}}
   function connectionText(){
     const state=window.GBTI_DONATIONS?.state().connection;
-    connection.textContent=state==='connected'?'实时到账通道已连接':state==='connecting'?'正在连接实时到账通道':'实时到账联动暂不可用，可以普通扫码或预览特效。';
+    connection.textContent=window.GBTI_DONATION_CLOUD_ENABLED===false?'实时到账联动已暂停。':state==='connected'?'实时到账通道已连接':state==='connecting'?'正在连接实时到账通道':'实时到账联动暂不可用，可以普通扫码或预览特效。';
     render();
   }
   function show(value){
