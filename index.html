@@ -62,9 +62,9 @@
   <script src="result-pages.js?v=share-title" defer></script>
   <script src="market-mood.js" defer></script>
   <script src="donation-core.js?v=20261111-sse1" defer></script>
-  <script src="donation-effects.js?v=20261111-offline" defer></script>
-  <script src="donation-cloud.js?v=20261111-offline" defer></script>
-  <script src="donation-form.js?v=20261111-offline" defer></script>
+  <script src="donation-effects.js?v=20261212" defer></script>
+  <script src="donation-cloud.js?v=20261212" defer></script>
+  <script src="donation-form.js?v=20261212" defer></script>
 </head>
 <body>
   <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
@@ -436,9 +436,28 @@
         <div class="donate-backdrop" data-donate-close></div>
         <div class="donate-card" role="dialog" aria-modal="true" aria-label="打赏作者">
           <div class="donation-heading"><h2>给小宇宙一点支持</h2><button class="donation-dismiss" type="button" data-donate-close data-donation-dismiss aria-label="关闭打赏窗口">✕</button></div>
-          <p class="donation-intro">感谢你的支持，可以使用支付宝扫码打赏。</p>
-          <div class="donation-qr" data-donation-qr><img src="assets/donate-qr.jpg?v=621818ec-alipay" alt="支付宝打赏收款二维码"><p class="donation-notice">金额由你决定，请在支付宝核对收款人后付款。</p></div>
-          <p class="donation-notice">实时到账特效与昵称配对已暂停，付款不会触发全站特效。</p>
+          <p class="donation-intro">可留昵称，让这份心意和到账特效一起出现。</p>
+          <form data-donation-draft hidden>
+            <label class="donation-field">公开昵称（可留空匿名）<input name="nickname" maxlength="20" autocomplete="off" placeholder="怎么称呼你？"></label>
+            <label class="donation-field">选择特效档位<select name="tier"><option value="spark">星光致谢 · ¥0.01–0.09</option><option value="meteor">流星礼花 · ¥0.10–0.99</option><option value="nova">星际庆典 · ¥1.00–1.99</option></select></label>
+            <label class="donation-consent"><input name="publishName" type="checkbox"><span>我同意匹配成功后，在所有正在浏览网站的访客页面展示这个昵称。</span></label>
+            <button class="donation-primary" type="submit" data-donation-action>生成专属金额</button>
+          </form>
+          <section data-donation-reservation hidden>
+            <p>本次请准确支付</p><p class="donation-amount" data-donation-amount></p>
+            <p data-donation-name></p><p class="donation-countdown" data-donation-countdown></p>
+            <button class="donation-primary" type="button" data-donation-confirm data-donation-action>确认金额，显示支付宝收款码</button>
+            <div class="donation-qr" data-donation-qr hidden><img src="assets/donate-qr.jpg?v=621818ec-alipay" alt="支付宝打赏收款二维码"><p class="donation-notice">请在支付宝手动输入上方金额，核对收款人后付款。</p></div>
+            <button class="donation-secondary" type="button" data-donation-renew data-donation-action>取消预留，重新选择</button>
+          </section>
+          <p class="donation-error" role="alert" data-donation-error hidden></p>
+          <p class="donation-connection" data-donation-connection aria-live="polite"></p>
+          <details data-donation-fallback>
+            <summary>普通扫码打赏</summary>
+            <div class="donation-qr"><img src="assets/donate-qr.jpg?v=621818ec-alipay" alt="支付宝普通打赏收款二维码"><p class="donation-notice">金额自定。普通扫码没有金额预留，若要测试昵称配对，请使用上方专属金额。</p></div>
+          </details>
+          <p class="donation-notice">专属金额保留 5 分钟。延迟通知、同额转账或金额不符可能导致漏配或误配。配对记录约 24 小时后清理。</p>
+          <p class="donation-notice"><a href="donation-preview.html">预览打赏特效</a></p>
         </div>
       </div>
     </div>
