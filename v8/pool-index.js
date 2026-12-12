@@ -1,7 +1,6 @@
-// 由 tools/build-pool.py 自动生成，请勿手工编辑。指数调样后重跑该脚本即可。
-// 覆盖：沪深300 + 科创50 + 创业板指；生成时间：2026-10-14
-// 这些标的不带人工风格标签，风格由页面按当日行情指标自动推导（规则见 allocation.js）。
-const GBTI_POOL_INDEX_META = {"generatedAt": "2026-10-14", "count": 368, "indexes": ["沪深300", "科创50", "创业板指"]};
+// 指数成分采用 Tushare Pro 最近一期月度快照（2026-11-30）。
+// 人工候选池优先，扩展池风格由 allocation.js 按行情推导。
+const GBTI_POOL_INDEX_META = {"generatedAt": "2026-12-12", "count": 361, "indexes": ["沪深300", "科创50", "创业板指"], "membersAsOf": "2026-11-30", "source": "Tushare Pro 指数成分和权重"};
 const GBTI_POOL_INDEX = [
   {
     "code": "000001.SZ",
@@ -20,13 +19,6 @@ const GBTI_POOL_INDEX = [
   {
     "code": "000063.SZ",
     "name": "中兴通讯",
-    "indexes": [
-      "沪深300"
-    ]
-  },
-  {
-    "code": "000069.SZ",
-    "name": "华侨城Ａ",
     "indexes": [
       "沪深300"
     ]
@@ -109,6 +101,13 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
+    "code": "000630.SZ",
+    "name": "铜陵有色",
+    "indexes": [
+      "沪深300"
+    ]
+  },
+  {
     "code": "000651.SZ",
     "name": "格力电器",
     "indexes": [
@@ -116,8 +115,8 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
-    "code": "000661.SZ",
-    "name": "长春高新",
+    "code": "000657.SZ",
+    "name": "中钨高新",
     "indexes": [
       "沪深300"
     ]
@@ -137,13 +136,6 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
-    "code": "000733.SZ",
-    "name": "振华科技",
-    "indexes": [
-      "沪深300"
-    ]
-  },
-  {
     "code": "000768.SZ",
     "name": "中航西飞",
     "indexes": [
@@ -158,13 +150,6 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
-    "code": "000786.SZ",
-    "name": "北新建材",
-    "indexes": [
-      "沪深300"
-    ]
-  },
-  {
     "code": "000792.SZ",
     "name": "盐湖股份",
     "indexes": [
@@ -172,22 +157,8 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
-    "code": "000800.SZ",
-    "name": "一汽解放",
-    "indexes": [
-      "沪深300"
-    ]
-  },
-  {
-    "code": "000876.SZ",
-    "name": "新 希 望",
-    "indexes": [
-      "沪深300"
-    ]
-  },
-  {
-    "code": "000877.SZ",
-    "name": "天山股份",
+    "code": "000807.SZ",
+    "name": "云铝股份",
     "indexes": [
       "沪深300"
     ]
@@ -207,6 +178,13 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
+    "code": "000975.SZ",
+    "name": "山金国际",
+    "indexes": [
+      "沪深300"
+    ]
+  },
+  {
     "code": "000977.SZ",
     "name": "浪潮信息",
     "indexes": [
@@ -214,8 +192,8 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
-    "code": "000983.SZ",
-    "name": "山西焦煤",
+    "code": "000988.SZ",
+    "name": "华工科技",
     "indexes": [
       "沪深300"
     ]
@@ -228,8 +206,22 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
-    "code": "001289.SZ",
-    "name": "龙源电力",
+    "code": "001280.SZ",
+    "name": "中国铀业",
+    "indexes": [
+      "沪深300"
+    ]
+  },
+  {
+    "code": "001391.SZ",
+    "name": "国货航",
+    "indexes": [
+      "沪深300"
+    ]
+  },
+  {
+    "code": "001965.SZ",
+    "name": "招商公路",
     "indexes": [
       "沪深300"
     ]
@@ -249,15 +241,15 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
-    "code": "002007.SZ",
-    "name": "华兰生物",
+    "code": "002027.SZ",
+    "name": "分众传媒",
     "indexes": [
       "沪深300"
     ]
   },
   {
-    "code": "002027.SZ",
-    "name": "分众传媒",
+    "code": "002028.SZ",
+    "name": "思源电气",
     "indexes": [
       "沪深300"
     ]
@@ -284,13 +276,6 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
-    "code": "002129.SZ",
-    "name": "TCL中环",
-    "indexes": [
-      "沪深300"
-    ]
-  },
-  {
     "code": "002142.SZ",
     "name": "宁波银行",
     "indexes": [
@@ -300,13 +285,6 @@ const GBTI_POOL_INDEX = [
   {
     "code": "002179.SZ",
     "name": "中航光电",
-    "indexes": [
-      "沪深300"
-    ]
-  },
-  {
-    "code": "002180.SZ",
-    "name": "奔图科技",
     "indexes": [
       "沪深300"
     ]
@@ -340,15 +318,8 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
-    "code": "002252.SZ",
-    "name": "上海莱士",
-    "indexes": [
-      "沪深300"
-    ]
-  },
-  {
-    "code": "002271.SZ",
-    "name": "东方雨虹",
+    "code": "002294.SZ",
+    "name": "信立泰",
     "indexes": [
       "沪深300"
     ]
@@ -375,15 +346,22 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
-    "code": "002410.SZ",
-    "name": "广联达",
+    "code": "002353.SZ",
+    "name": "杰瑞股份",
     "indexes": [
       "沪深300"
     ]
   },
   {
-    "code": "002459.SZ",
-    "name": "晶澳科技",
+    "code": "002384.SZ",
+    "name": "东山精密",
+    "indexes": [
+      "沪深300"
+    ]
+  },
+  {
+    "code": "002422.SZ",
+    "name": "科伦药业",
     "indexes": [
       "沪深300"
     ]
@@ -391,6 +369,13 @@ const GBTI_POOL_INDEX = [
   {
     "code": "002460.SZ",
     "name": "赣锋锂业",
+    "indexes": [
+      "沪深300"
+    ]
+  },
+  {
+    "code": "002463.SZ",
+    "name": "沪电股份",
     "indexes": [
       "沪深300"
     ]
@@ -410,22 +395,36 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
-    "code": "002555.SZ",
-    "name": "三七互娱",
+    "code": "002532.SZ",
+    "name": "天山铝业",
     "indexes": [
       "沪深300"
     ]
   },
   {
-    "code": "002601.SZ",
-    "name": "龙佰集团",
+    "code": "002558.SZ",
+    "name": "巨人网络",
     "indexes": [
       "沪深300"
     ]
   },
   {
-    "code": "002603.SZ",
-    "name": "以岭药业",
+    "code": "002600.SZ",
+    "name": "领益智造",
+    "indexes": [
+      "沪深300"
+    ]
+  },
+  {
+    "code": "002602.SZ",
+    "name": "世纪华通",
+    "indexes": [
+      "沪深300"
+    ]
+  },
+  {
+    "code": "002625.SZ",
+    "name": "光启技术",
     "indexes": [
       "沪深300"
     ]
@@ -459,22 +458,8 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
-    "code": "002812.SZ",
-    "name": "恩捷股份",
-    "indexes": [
-      "沪深300"
-    ]
-  },
-  {
-    "code": "002821.SZ",
-    "name": "凯莱英",
-    "indexes": [
-      "沪深300"
-    ]
-  },
-  {
-    "code": "002841.SZ",
-    "name": "视源股份",
+    "code": "002837.SZ",
+    "name": "英维克",
     "indexes": [
       "沪深300"
     ]
@@ -624,13 +609,6 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
-    "code": "300142.SZ",
-    "name": "沃森生物",
-    "indexes": [
-      "沪深300"
-    ]
-  },
-  {
     "code": "300144.SZ",
     "name": "宋城演艺",
     "indexes": [
@@ -648,7 +626,6 @@ const GBTI_POOL_INDEX = [
     "code": "300223.SZ",
     "name": "君正股份",
     "indexes": [
-      "沪深300",
       "创业板指"
     ]
   },
@@ -656,6 +633,7 @@ const GBTI_POOL_INDEX = [
     "code": "300251.SZ",
     "name": "光线传媒",
     "indexes": [
+      "沪深300",
       "创业板指"
     ]
   },
@@ -706,7 +684,6 @@ const GBTI_POOL_INDEX = [
     "code": "300347.SZ",
     "name": "泰格医药",
     "indexes": [
-      "沪深300",
       "创业板指"
     ]
   },
@@ -735,6 +712,7 @@ const GBTI_POOL_INDEX = [
     "code": "300394.SZ",
     "name": "天孚通信",
     "indexes": [
+      "沪深300",
       "创业板指"
     ]
   },
@@ -765,6 +743,7 @@ const GBTI_POOL_INDEX = [
     "code": "300418.SZ",
     "name": "昆仑万维",
     "indexes": [
+      "沪深300",
       "创业板指"
     ]
   },
@@ -787,6 +766,7 @@ const GBTI_POOL_INDEX = [
     "code": "300442.SZ",
     "name": "润泽科技",
     "indexes": [
+      "沪深300",
       "创业板指"
     ]
   },
@@ -802,7 +782,6 @@ const GBTI_POOL_INDEX = [
     "code": "300454.SZ",
     "name": "深信服",
     "indexes": [
-      "沪深300",
       "创业板指"
     ]
   },
@@ -831,6 +810,7 @@ const GBTI_POOL_INDEX = [
     "code": "300476.SZ",
     "name": "胜宏科技",
     "indexes": [
+      "沪深300",
       "创业板指"
     ]
   },
@@ -845,7 +825,6 @@ const GBTI_POOL_INDEX = [
     "code": "300496.SZ",
     "name": "中科创达",
     "indexes": [
-      "沪深300",
       "创业板指"
     ]
   },
@@ -861,6 +840,7 @@ const GBTI_POOL_INDEX = [
     "code": "300502.SZ",
     "name": "新易盛",
     "indexes": [
+      "沪深300",
       "创业板指"
     ]
   },
@@ -968,7 +948,6 @@ const GBTI_POOL_INDEX = [
     "code": "300751.SZ",
     "name": "迈为股份",
     "indexes": [
-      "沪深300",
       "创业板指"
     ]
   },
@@ -983,7 +962,6 @@ const GBTI_POOL_INDEX = [
     "code": "300759.SZ",
     "name": "康龙化成",
     "indexes": [
-      "沪深300",
       "创业板指"
     ]
   },
@@ -991,7 +969,6 @@ const GBTI_POOL_INDEX = [
     "code": "300763.SZ",
     "name": "锦浪科技",
     "indexes": [
-      "沪深300",
       "创业板指"
     ]
   },
@@ -1006,7 +983,6 @@ const GBTI_POOL_INDEX = [
     "code": "300782.SZ",
     "name": "卓胜微",
     "indexes": [
-      "沪深300",
       "创业板指"
     ]
   },
@@ -1014,6 +990,7 @@ const GBTI_POOL_INDEX = [
     "code": "300803.SZ",
     "name": "指南针",
     "indexes": [
+      "沪深300",
       "创业板指"
     ]
   },
@@ -1021,6 +998,7 @@ const GBTI_POOL_INDEX = [
     "code": "300832.SZ",
     "name": "新产业",
     "indexes": [
+      "沪深300",
       "创业板指"
     ]
   },
@@ -1035,6 +1013,7 @@ const GBTI_POOL_INDEX = [
     "code": "300866.SZ",
     "name": "安克创新",
     "indexes": [
+      "沪深300",
       "创业板指"
     ]
   },
@@ -1057,7 +1036,6 @@ const GBTI_POOL_INDEX = [
     "code": "300919.SZ",
     "name": "中伟新材",
     "indexes": [
-      "沪深300",
       "创业板指"
     ]
   },
@@ -1066,13 +1044,6 @@ const GBTI_POOL_INDEX = [
     "name": "震裕科技",
     "indexes": [
       "创业板指"
-    ]
-  },
-  {
-    "code": "300957.SZ",
-    "name": "贝泰妮",
-    "indexes": [
-      "沪深300"
     ]
   },
   {
@@ -1086,7 +1057,6 @@ const GBTI_POOL_INDEX = [
     "code": "300979.SZ",
     "name": "华利集团",
     "indexes": [
-      "沪深300",
       "创业板指"
     ]
   },
@@ -1102,6 +1072,7 @@ const GBTI_POOL_INDEX = [
     "code": "301165.SZ",
     "name": "锐捷网络",
     "indexes": [
+      "沪深300",
       "创业板指"
     ]
   },
@@ -1123,6 +1094,7 @@ const GBTI_POOL_INDEX = [
     "code": "301236.SZ",
     "name": "软通动力",
     "indexes": [
+      "沪深300",
       "创业板指"
     ]
   },
@@ -1145,6 +1117,7 @@ const GBTI_POOL_INDEX = [
     "code": "301308.SZ",
     "name": "江波龙",
     "indexes": [
+      "沪深300",
       "创业板指"
     ]
   },
@@ -1201,6 +1174,7 @@ const GBTI_POOL_INDEX = [
     "code": "302132.SZ",
     "name": "中航成飞",
     "indexes": [
+      "沪深300",
       "创业板指"
     ]
   },
@@ -1275,6 +1249,20 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
+    "code": "600026.SH",
+    "name": "中远海能",
+    "indexes": [
+      "沪深300"
+    ]
+  },
+  {
+    "code": "600027.SH",
+    "name": "华电国际",
+    "indexes": [
+      "沪深300"
+    ]
+  },
+  {
     "code": "600029.SH",
     "name": "南方航空",
     "indexes": [
@@ -1305,6 +1293,13 @@ const GBTI_POOL_INDEX = [
   {
     "code": "600061.SH",
     "name": "国投资本",
+    "indexes": [
+      "沪深300"
+    ]
+  },
+  {
+    "code": "600066.SH",
+    "name": "宇通客车",
     "indexes": [
       "沪深300"
     ]
@@ -1345,8 +1340,15 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
-    "code": "600132.SH",
-    "name": "重庆啤酒",
+    "code": "600118.SH",
+    "name": "中国卫星",
+    "indexes": [
+      "沪深300"
+    ]
+  },
+  {
+    "code": "600160.SH",
+    "name": "巨化股份",
     "indexes": [
       "沪深300"
     ]
@@ -1387,6 +1389,13 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
+    "code": "600221.SH",
+    "name": "海航控股",
+    "indexes": [
+      "沪深300"
+    ]
+  },
+  {
     "code": "600233.SH",
     "name": "圆通速递",
     "indexes": [
@@ -1396,13 +1405,6 @@ const GBTI_POOL_INDEX = [
   {
     "code": "600276.SH",
     "name": "恒瑞医药",
-    "indexes": [
-      "沪深300"
-    ]
-  },
-  {
-    "code": "600332.SH",
-    "name": "白云山",
     "indexes": [
       "沪深300"
     ]
@@ -1436,6 +1438,13 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
+    "code": "600415.SH",
+    "name": "小商品城",
+    "indexes": [
+      "沪深300"
+    ]
+  },
+  {
     "code": "600426.SH",
     "name": "华鲁恒升",
     "indexes": [
@@ -1464,6 +1473,13 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
+    "code": "600482.SH",
+    "name": "中国动力",
+    "indexes": [
+      "沪深300"
+    ]
+  },
+  {
     "code": "600489.SH",
     "name": "中金黄金",
     "indexes": [
@@ -1478,8 +1494,22 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
+    "code": "600522.SH",
+    "name": "中天科技",
+    "indexes": [
+      "沪深300"
+    ]
+  },
+  {
     "code": "600547.SH",
     "name": "山东黄金",
+    "indexes": [
+      "沪深300"
+    ]
+  },
+  {
+    "code": "600549.SH",
+    "name": "厦门钨业",
     "indexes": [
       "沪深300"
     ]
@@ -1520,13 +1550,6 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
-    "code": "600606.SH",
-    "name": "绿地控股",
-    "indexes": [
-      "沪深300"
-    ]
-  },
-  {
     "code": "600660.SH",
     "name": "福耀玻璃",
     "indexes": [
@@ -1548,22 +1571,8 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
-    "code": "600732.SH",
-    "name": "爱旭股份",
-    "indexes": [
-      "沪深300"
-    ]
-  },
-  {
     "code": "600741.SH",
     "name": "华域汽车",
-    "indexes": [
-      "沪深300"
-    ]
-  },
-  {
-    "code": "600754.SH",
-    "name": "锦江酒店",
     "indexes": [
       "沪深300"
     ]
@@ -1592,13 +1601,6 @@ const GBTI_POOL_INDEX = [
   {
     "code": "600809.SH",
     "name": "山西汾酒",
-    "indexes": [
-      "沪深300"
-    ]
-  },
-  {
-    "code": "600837.SH",
-    "name": "海通证券",
     "indexes": [
       "沪深300"
     ]
@@ -1660,6 +1662,13 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
+    "code": "600930.SH",
+    "name": "华电新能",
+    "indexes": [
+      "沪深300"
+    ]
+  },
+  {
     "code": "600938.SH",
     "name": "中国海油",
     "indexes": [
@@ -1695,6 +1704,13 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
+    "code": "601018.SH",
+    "name": "宁波港",
+    "indexes": [
+      "沪深300"
+    ]
+  },
+  {
     "code": "601021.SH",
     "name": "春秋航空",
     "indexes": [
@@ -1702,8 +1718,8 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
-    "code": "601059.SH",
-    "name": "信达证券",
+    "code": "601058.SH",
+    "name": "赛轮轮胎",
     "indexes": [
       "沪深300"
     ]
@@ -1711,6 +1727,13 @@ const GBTI_POOL_INDEX = [
   {
     "code": "601066.SH",
     "name": "中信建投",
+    "indexes": [
+      "沪深300"
+    ]
+  },
+  {
+    "code": "601077.SH",
+    "name": "渝农商行",
     "indexes": [
       "沪深300"
     ]
@@ -1737,15 +1760,22 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
-    "code": "601138.SH",
-    "name": "工业富联",
+    "code": "601127.SH",
+    "name": "赛力斯",
     "indexes": [
       "沪深300"
     ]
   },
   {
-    "code": "601155.SH",
-    "name": "新城控股",
+    "code": "601136.SH",
+    "name": "XD首创证",
+    "indexes": [
+      "沪深300"
+    ]
+  },
+  {
+    "code": "601138.SH",
+    "name": "工业富联",
     "indexes": [
       "沪深300"
     ]
@@ -1793,13 +1823,6 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
-    "code": "601236.SH",
-    "name": "红塔证券",
-    "indexes": [
-      "沪深300"
-    ]
-  },
-  {
     "code": "601238.SH",
     "name": "广汽集团",
     "indexes": [
@@ -1822,7 +1845,7 @@ const GBTI_POOL_INDEX = [
   },
   {
     "code": "601328.SH",
-    "name": "交通银行",
+    "name": "XD交通银",
     "indexes": [
       "沪深300"
     ]
@@ -1856,6 +1879,13 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
+    "code": "601456.SH",
+    "name": "国联民生",
+    "indexes": [
+      "沪深300"
+    ]
+  },
+  {
     "code": "601601.SH",
     "name": "中国太保",
     "indexes": [
@@ -1865,13 +1895,6 @@ const GBTI_POOL_INDEX = [
   {
     "code": "601607.SH",
     "name": "上海医药",
-    "indexes": [
-      "沪深300"
-    ]
-  },
-  {
-    "code": "601615.SH",
-    "name": "明阳智能",
     "indexes": [
       "沪深300"
     ]
@@ -1899,7 +1922,7 @@ const GBTI_POOL_INDEX = [
   },
   {
     "code": "601658.SH",
-    "name": "邮储银行",
+    "name": "XD邮储银",
     "indexes": [
       "沪深300"
     ]
@@ -1940,8 +1963,8 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
-    "code": "601699.SH",
-    "name": "潞安环能",
+    "code": "601727.SH",
+    "name": "上海电气",
     "indexes": [
       "沪深300"
     ]
@@ -1968,22 +1991,8 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
-    "code": "601799.SH",
-    "name": "星宇股份",
-    "indexes": [
-      "沪深300"
-    ]
-  },
-  {
     "code": "601800.SH",
     "name": "中国交建",
-    "indexes": [
-      "沪深300"
-    ]
-  },
-  {
-    "code": "601808.SH",
-    "name": "中海油服",
     "indexes": [
       "沪深300"
     ]
@@ -2003,15 +2012,15 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
-    "code": "601838.SH",
-    "name": "成都银行",
+    "code": "601825.SH",
+    "name": "沪农商行",
     "indexes": [
       "沪深300"
     ]
   },
   {
-    "code": "601865.SH",
-    "name": "福莱特",
+    "code": "601838.SH",
+    "name": "成都银行",
     "indexes": [
       "沪深300"
     ]
@@ -2088,7 +2097,7 @@ const GBTI_POOL_INDEX = [
   },
   {
     "code": "601988.SH",
-    "name": "中国银行",
+    "name": "XD中国银",
     "indexes": [
       "沪深300"
     ]
@@ -2115,13 +2124,6 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
-    "code": "603195.SH",
-    "name": "公牛集团",
-    "indexes": [
-      "沪深300"
-    ]
-  },
-  {
     "code": "603259.SH",
     "name": "药明康德",
     "indexes": [
@@ -2143,8 +2145,8 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
-    "code": "603290.SH",
-    "name": "斯达半导",
+    "code": "603296.SH",
+    "name": "华勤技术",
     "indexes": [
       "沪深300"
     ]
@@ -2164,22 +2166,8 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
-    "code": "603486.SH",
-    "name": "科沃斯",
-    "indexes": [
-      "沪深300"
-    ]
-  },
-  {
     "code": "603501.SH",
     "name": "豪威集团",
-    "indexes": [
-      "沪深300"
-    ]
-  },
-  {
-    "code": "603659.SH",
-    "name": "璞泰来",
     "indexes": [
       "沪深300"
     ]
@@ -2192,22 +2180,8 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
-    "code": "603806.SH",
-    "name": "XD福斯特",
-    "indexes": [
-      "沪深300"
-    ]
-  },
-  {
-    "code": "603833.SH",
-    "name": "欧派家居",
-    "indexes": [
-      "沪深300"
-    ]
-  },
-  {
-    "code": "603899.SH",
-    "name": "晨光股份",
+    "code": "603893.SH",
+    "name": "瑞芯微",
     "indexes": [
       "沪深300"
     ]
@@ -2221,7 +2195,7 @@ const GBTI_POOL_INDEX = [
   },
   {
     "code": "605117.SH",
-    "name": "XD德业股",
+    "name": "德业股份",
     "indexes": [
       "沪深300"
     ]
@@ -2252,6 +2226,7 @@ const GBTI_POOL_INDEX = [
     "code": "688009.SH",
     "name": "中国通号",
     "indexes": [
+      "沪深300",
       "科创50"
     ]
   },
@@ -2290,20 +2265,15 @@ const GBTI_POOL_INDEX = [
     "code": "688047.SH",
     "name": "龙芯中科",
     "indexes": [
+      "沪深300",
       "科创50"
-    ]
-  },
-  {
-    "code": "688065.SH",
-    "name": "凯赛生物",
-    "indexes": [
-      "沪深300"
     ]
   },
   {
     "code": "688072.SH",
     "name": "拓荆科技",
     "indexes": [
+      "沪深300",
       "科创50"
     ]
   },
@@ -2311,6 +2281,7 @@ const GBTI_POOL_INDEX = [
     "code": "688082.SH",
     "name": "盛美上海",
     "indexes": [
+      "沪深300",
       "科创50"
     ]
   },
@@ -2362,6 +2333,7 @@ const GBTI_POOL_INDEX = [
     "code": "688183.SH",
     "name": "生益电子",
     "indexes": [
+      "沪深300",
       "科创50"
     ]
   },
@@ -2369,7 +2341,6 @@ const GBTI_POOL_INDEX = [
     "code": "688187.SH",
     "name": "时代电气",
     "indexes": [
-      "沪深300",
       "科创50"
     ]
   },
@@ -2382,14 +2353,14 @@ const GBTI_POOL_INDEX = [
   },
   {
     "code": "688213.SH",
-    "name": "思特威",
+    "name": "思特威-W",
     "indexes": [
       "科创50"
     ]
   },
   {
     "code": "688220.SH",
-    "name": "翱捷科技",
+    "name": "翱捷科技-U",
     "indexes": [
       "科创50"
     ]
@@ -2448,13 +2419,6 @@ const GBTI_POOL_INDEX = [
     ]
   },
   {
-    "code": "688363.SH",
-    "name": "华熙生物",
-    "indexes": [
-      "沪深300"
-    ]
-  },
-  {
     "code": "688375.SH",
     "name": "国博电子",
     "indexes": [
@@ -2471,7 +2435,7 @@ const GBTI_POOL_INDEX = [
   },
   {
     "code": "688469.SH",
-    "name": "芯联集成",
+    "name": "芯联集成-U",
     "indexes": [
       "科创50"
     ]
@@ -2480,6 +2444,7 @@ const GBTI_POOL_INDEX = [
     "code": "688472.SH",
     "name": "阿特斯",
     "indexes": [
+      "沪深300",
       "科创50"
     ]
   },
@@ -2494,6 +2459,7 @@ const GBTI_POOL_INDEX = [
     "code": "688506.SH",
     "name": "百利天恒",
     "indexes": [
+      "沪深300",
       "科创50"
     ]
   },
@@ -2501,6 +2467,7 @@ const GBTI_POOL_INDEX = [
     "code": "688521.SH",
     "name": "芯原股份",
     "indexes": [
+      "沪深300",
       "科创50"
     ]
   },
@@ -2509,13 +2476,6 @@ const GBTI_POOL_INDEX = [
     "name": "佰维存储",
     "indexes": [
       "科创50"
-    ]
-  },
-  {
-    "code": "688561.SH",
-    "name": "奇安信",
-    "indexes": [
-      "沪深300"
     ]
   },
   {
@@ -2536,7 +2496,6 @@ const GBTI_POOL_INDEX = [
     "code": "688599.SH",
     "name": "天合光能",
     "indexes": [
-      "沪深300",
       "科创50"
     ]
   },
@@ -2549,7 +2508,7 @@ const GBTI_POOL_INDEX = [
   },
   {
     "code": "688702.SH",
-    "name": "盛科通信",
+    "name": "盛科通信-U",
     "indexes": [
       "科创50"
     ]
@@ -2584,14 +2543,14 @@ const GBTI_POOL_INDEX = [
   },
   {
     "code": "688795.SH",
-    "name": "摩尔线程",
+    "name": "摩尔线程-U",
     "indexes": [
       "科创50"
     ]
   },
   {
     "code": "688802.SH",
-    "name": "沐曦股份",
+    "name": "沐曦股份-U",
     "indexes": [
       "科创50"
     ]
@@ -2613,7 +2572,7 @@ const GBTI_POOL_INDEX = [
   },
   {
     "code": "689009.SH",
-    "name": "九号公司",
+    "name": "九号公司-WD",
     "indexes": [
       "科创50"
     ]
