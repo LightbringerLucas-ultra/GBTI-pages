@@ -16,7 +16,7 @@
     value: "价值稳健", quality: "质量成长", steady: "大盘稳健", trend: "趋势动量"
   };
 
-  var PROGRESS_KEY = "gbti-progress-v6-20261013";
+  var PROGRESS_KEY = "gbti-progress-current-1";
   var STYLE_SERIES = { value: "sh000922", quality: "sz399006", steady: "sh000016", trend: "sh000852" };
   var STYLE_ORDER = ["value", "quality", "steady", "trend"];
   var BENCHMARKS = ["sh000300", "sh000001"];

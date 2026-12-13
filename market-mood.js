@@ -10,7 +10,7 @@
   /* market-data.js 用 const 声明，不挂到 window 上，所以要先按全局词法名取，取不到再退回 window。 */
   var MARKET = typeof GBTI_MARKET !== "undefined" ? GBTI_MARKET : (root.GBTI_MARKET || null);
   var ALLOC = typeof GBTI_ALLOC !== "undefined" ? GBTI_ALLOC : (root.GBTI_ALLOC || null);
-  var PROGRESS_KEY = "gbti-progress-v6-20261013";
+  var PROGRESS_KEY = "gbti-progress-current-1";
 
   var DIMENSIONS = typeof dimensions !== "undefined" ? dimensions : [];
   var PERSONALITIES = typeof personalities !== "undefined" ? personalities : [];

@@ -41,8 +41,8 @@ document.querySelector("#back-to-top").addEventListener("click", function () {
   window.scrollTo({ top: 0, behavior: "smooth" });
 });
 
-// V6 情境题使用独立进度；旧题答案仍保留在旧键中，不套用到新题。
-const PROGRESS_KEY = "gbti-progress-v6-20261013";
+// Only the public questionnaire uses this storage key.
+const PROGRESS_KEY = "gbti-progress-current-1";
 const RING_CIRCUMFERENCE = 2 * Math.PI * 50;
 
 let currentIndex = 0;

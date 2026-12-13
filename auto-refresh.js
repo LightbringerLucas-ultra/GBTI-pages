@@ -16,7 +16,7 @@
   "use strict";
 
   var SESSION_KEY = "gbti-auto-refresh-v1";
-  var PROGRESS_KEYS = ["gbti-progress-v6-20261013", "gbti-result-v1"];
+  var PROGRESS_KEYS = ["gbti-progress-current-1", "gbti-result-v1"];
   var DELAY = 1500;
 
   function pad(n) { return (n < 10 ? "0" : "") + n; }

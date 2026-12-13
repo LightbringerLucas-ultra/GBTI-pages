@@ -20,7 +20,7 @@
     /* 皮肤由 theme-sync.js 同步；此处恢复答题进度。 */
     (function () {
       try {
-        var progress = JSON.parse(localStorage.getItem("gbti-progress-v6-20261013") || "null");
+        var progress = JSON.parse(localStorage.getItem("gbti-progress-current-1") || "null");
         if (progress && Array.isArray(progress.answers) && progress.answers.length) window.__gbtiResume = progress;
       } catch (error) { /* 无痕模式或存储被禁用时静默跳过。 */ }
     })();
@@ -34,7 +34,7 @@
   <link rel="stylesheet" href="news.css">
   <link rel="stylesheet" href="disclaimer.css">
   <!-- 按依赖顺序加载。全部为普通脚本，双击 HTML 即可离线运行。 -->
-  <script src="questions.js" defer></script>
+  <script src="questions.js?v=progress-current-1" defer></script>
   <script src="scoring.js" defer></script>
   <script src="characters.js" defer></script>
   <script src="poster.js" defer></script>
@@ -47,20 +47,20 @@
   <script src="plan.js" defer></script>
   <script src="ai.js?v=20261111-clean-header" defer></script>
   <script src="live-refresh.js?v=20261111-sync" defer></script>
-  <script src="auto-refresh.js?v=20261111-sync" defer></script>
+  <script src="auto-refresh.js?v=progress-current-1" defer></script>
   <script src="update.js?v=20261111-sync" defer></script>
   <script src="news-engine.js" defer></script>
   <script src="news-data.js?v=20261212-1740" defer></script>
   <script src="news.js" defer></script>
   <script src="news-map.js?v=20261212-1740" defer></script>
-  <script src="test.js?v=plan-data-fold" defer></script>
+  <script src="test.js?v=progress-current-1" defer></script>
   <!-- 玄学操盘适配度模块（纯新增）：lunar.js 提供黄历，metaphysics.js 提供双维画像 + 适配度 + AI 解读 -->
   <script src="lunar.js" defer></script>
   <script src="metaphysics.js?v=20261111-clean-header" defer></script>
   <!-- 塔罗映照模块（纯新增）：依赖 metaphysics.js 暴露的 GBTI_XUANXUE.readingFor 做东西合参 -->
   <script src="tarot.js" defer></script>
   <script src="result-pages.js?v=share-title" defer></script>
-  <script src="market-mood.js" defer></script>
+  <script src="market-mood.js?v=progress-current-1" defer></script>
   <script src="donation-core.js?v=20261111-sse1" defer></script>
   <script src="donation-effects.js?v=20261212" defer></script>
   <script src="donation-cloud.js?v=20261212-paused" defer></script>

@@ -46,7 +46,7 @@
     var code = window.GBTI_WB && window.GBTI_WB.personaCode ? window.GBTI_WB.personaCode() : "";
     if (code) return code;
     try {
-      var raw = JSON.parse(localStorage.getItem("gbti-progress-v6-20261013") || "null");
+      var raw = JSON.parse(localStorage.getItem("gbti-progress-current-1") || "null");
       if (raw && Array.isArray(raw.answers) && typeof calculateResult === "function") {
         return calculateResult(raw.answers).axisCode;
       }

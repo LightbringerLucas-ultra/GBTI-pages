@@ -643,7 +643,7 @@ const questionPool = [
 /* ---------- 抽题 ---------- */
 
 const QUESTIONS_PER_DIMENSION = 7;
-const QUESTION_PROGRESS_KEY = "gbti-progress-v6-20261013";
+const QUESTION_PROGRESS_KEY = "gbti-progress-current-1";
 
 function shuffleQuestions(list) {
   const copy = list.slice();

@@ -24,7 +24,7 @@
   var DIMENSIONS = typeof dimensions !== "undefined" ? dimensions : [];
   var calcResult = typeof calculateResult === "function" ? calculateResult : null;
 
-  var PROGRESS_KEY = "gbti-progress-v6-20261013";
+  var PROGRESS_KEY = "gbti-progress-current-1";
   var FAV_KEY = "gbti-workbench-favs";
   /* 每页条数：408 行一次铺完又长又卡，按 20 条分页。导出仍走全部筛选结果，不受分页影响。 */
   var PAGE_SIZE = 20;
